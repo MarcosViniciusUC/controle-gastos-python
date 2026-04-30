@@ -1,6 +1,6 @@
 # Controle de Gastos em Python
 
-Projeto simples que fiz para treinar lógica de programação em Python.
+Projeto simples para treinar lógica de programação em Python.
 
 --- Funcionalidades
 - Adicionar gastos
